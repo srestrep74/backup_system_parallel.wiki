@@ -1,7 +1,7 @@
 /secure_backup_system
 │
 ├── /docs                       # Documentación del proyecto
-│   ├── requirements.txt         # Dependencias del proyecto
+│   ├── requirements.txt        # Dependencias del proyecto
 │   └── design.md               # Diseño técnico (arquitectura, decisiones)
 │
 ├── /src                        # Código fuente principal
