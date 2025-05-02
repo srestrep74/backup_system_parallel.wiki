@@ -1,3 +1,4 @@
+```
 /secure_backup_system
 │
 ├── /docs                       # Documentación del proyecto
@@ -29,3 +30,4 @@
 ├── /logs                       # Logs de ejecución (debug/errores)
 │
 └── README.md                   # Guía de instalación y uso
+```
